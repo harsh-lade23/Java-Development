@@ -32,5 +32,4 @@ bin/
 .DS_Store
 
 src/gradle
-src/stream
 src/maven
