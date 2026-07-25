@@ -206,13 +206,3 @@ public class CalcTest {
 `PER_METHOD` is default behavior. Now, as we have set the test instance as `PER_CLASS`, the instance will be created
 only once, so we don't need to make `BeforeAll` and `AfterAll` functions static, can make them non-static as well.
 
-
-
-
-
-
-
-
-
-
-
